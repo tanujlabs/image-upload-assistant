@@ -1,7 +1,7 @@
 {
   "name": "image-upload-assistant",
   "version": "1.0.0",
-  "description": "A privacy-first Chrome extension for editing and optimizing images and PDFs locally before uploading.",
+  "description": "Edit, optimize, and upload images and PDFs without leaving the page. All processing is local.",
   "type": "module",
   "license": "MIT",
   "author": "TanujLabs",

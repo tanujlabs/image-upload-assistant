@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "Image Upload Assistant",
   "version": "1.0.0",
-  "description": "A private, local editor for file uploads.",
+  "description": "Edit, optimize, and upload images and PDFs without leaving the page. All processing is local.",
   "icons": {
     "16": "logo.png",
     "32": "logo.png",

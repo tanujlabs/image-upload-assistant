@@ -14,7 +14,7 @@
 .iua-tool select, .iua-button-row button, .iua-pages button, .iua-primary, .iua-secondary, .iua-icon-button { transition: background-color .18s ease, border-color .18s ease, color .18s ease, transform .12s ease, opacity .18s ease; }
 .iua-button-row button:active, .iua-pages button:active, .iua-primary:active, .iua-secondary:active { transform: scale(.96); }
 .iua-range input { transition: accent-color .18s ease; } .iua-range input:active { cursor: grabbing; }
-.iua-crop-selection { transition: left .12s ease, right .12s ease, top .12s ease, bottom .12s ease; }
+.iua-crop-selection { transition: left .15s cubic-bezier(.16,1,.3,1), right .15s cubic-bezier(.16,1,.3,1), top .15s cubic-bezier(.16,1,.3,1), bottom .15s cubic-bezier(.16,1,.3,1); }
 .iua-checkbox input { accent-color: #7fa7d8; transition: accent-color .18s ease; }
 .iua-reset-btn { display: grid; place-items: center; margin: 8px auto 0; width: 32px; height: 32px; border: 1px solid #354152; border-radius: 50%; background: #192230; color: #aeb8c7; cursor: pointer; transition: background-color .18s ease, border-color .18s ease, color .18s ease, transform .12s ease; }
 .iua-reset-btn:hover { background: #294564; border-color: #7499c9; color: #fff; }

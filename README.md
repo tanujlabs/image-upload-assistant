@@ -1,17 +1,40 @@
 # Image Upload Assistant
 
-A privacy-first Chrome extension for editing and optimizing images and PDFs locally before uploading. All processing happens in the browser — no data is sent to any server.
+![License](https://img.shields.io/badge/license-MIT-blue)
+![Manifest](https://img.shields.io/badge/manifest-v3-green)
+![React](https://img.shields.io/badge/React-19-61dafb)
+![TypeScript](https://img.shields.io/badge/TypeScript-6.0-3178c6)
+
+A privacy-first Chrome extension for editing and optimizing images and PDFs locally before uploading. All processing happens in the browser. No file data is transmitted to any server.
 
 ## Features
 
-- **Image Adjustments** — Brightness, contrast, saturation, exposure, gamma, and sharpness with real-time preview
-- **Cropping** — Free-form drag-to-crop or aspect-ratio presets (1:1, 4:3, 16:9)
-- **Rotation & Flip** — 90°/180°/270° rotation, horizontal and vertical flip
-- **Resize & Convert** — PNG, JPEG, WEBP output with quality and dimension control
-- **PDF Compression** — Reduce PDF file size with adjustable quality
-- **PDF Page Management** — Reorder and remove individual pages
-- **EXIF Removal** — Strip metadata from images
-- **Reset** — One-click revert to original state
+**Image Editing**
+
+- Brightness, contrast, saturation, exposure, gamma, and sharpness adjustments with real-time preview
+- Free-form drag-to-crop or aspect-ratio presets (1:1, 4:3, 16:9)
+- 90/180/270 degree rotation, horizontal and vertical flip
+- Resize and format conversion (PNG, JPEG, WEBP) with quality control
+- EXIF metadata removal
+- One-click reset to original state
+
+**PDF Tools**
+
+- PDF compression with adjustable quality
+- Page reordering and removal
+
+## Screenshots
+
+| Screenshot | Description |
+| --- | --- |
+| 1. Image Editing | Slider controls with live preview |
+| 2. PDF Tools | Compression slider with size estimate |
+| 3. Works Everywhere | Assistant button beside file inputs on various sites |
+| 4. Upload Workflow | Edit-to-upload flow from start to finish |
+| 5. Privacy | Local processing indicator |
+| 6. Settings | Popup toggle with enable/disable switch |
+
+Screenshots should be 1280x800 pixels.
 
 ## Installation
 
@@ -34,13 +57,31 @@ npm run build
 
 Output is written to `dist/`.
 
-## Loading the Extension
+## Loading the Unpacked Extension
 
 1. Open `chrome://extensions` in Chrome or Edge
 2. Enable **Developer mode** (top-right toggle)
 3. Click **Load unpacked**
 4. Select the `dist/` directory
 5. The extension icon appears in the toolbar
+
+## Permissions
+
+| Permission | Reason |
+| --- | --- |
+| `storage` | Save user preferences (enable/disable toggle, format defaults) |
+| `<all_urls>` (content script) | Inject the assistant button beside file inputs on any page the user visits |
+
+The extension does not use `activeTab`, `scripting`, or `host_permissions`. Content scripts run at `document_idle` and only add a launcher button next to `<input type="file">` elements. No network requests are made.
+
+## Privacy
+
+- Files never leave the browser
+- No tracking or analytics
+- No user account required
+- No personal data collected
+
+See [PRIVACY.md](PRIVACY.md) for the full privacy policy.
 
 ## Tech Stack
 
@@ -54,12 +95,13 @@ Output is written to `dist/`.
 | JSZip | PDF compression |
 | Oxlint | Linting |
 
-## Project Structure
+## Folder Structure
 
 ```
 src/
   content.tsx              Content script entry, shadow DOM setup
   extension/
+    EditorModal.tsx        Modal wrapper with overlay and footer
     ExtensionApp.tsx       Main app router (image vs PDF)
     ImageEditor.tsx        Image editor UI
     PdfEditor.tsx          PDF editor UI
@@ -79,7 +121,7 @@ Contributions are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines
 
 ## License
 
-MIT License — see [LICENSE](LICENSE) for full text.
+MIT License. See [LICENSE](LICENSE) for full text.
 
 Copyright (c) 2026 TanujLabs
 
