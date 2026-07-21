@@ -149,7 +149,7 @@ All screenshots should be 1280x800 pixels.
 
 - **Dimensions:** 440x280 pixels
 - **Style:** Dark background (#1a1a2e or similar deep navy)
-- **Layout:** logo.png centered or left-aligned at 60-80px size. Extension name "Image Upload Assistant" below or beside the logo in white text. Short tagline: "Edit. Optimize. Upload." in muted gold (#c8a951).
+- **Layout:** icon-128.png centered or left-aligned at 60-80px size. Extension name "Image Upload Assistant" below or beside the logo in white text. Short tagline: "Edit. Optimize. Upload." in muted gold (#c8a951).
 - **Typography:** Clean sans-serif (Inter or system font). Title at 28-32px, tagline at 16-18px.
 - **No stock photos.** Minimal design. Logo is the primary visual element.
 - **Border:** Optional thin golden border (#c8a951) at 1-2px.
@@ -158,7 +158,7 @@ All screenshots should be 1280x800 pixels.
 
 - **Dimensions:** 1400x560 pixels
 - **Style:** Clean, minimal. Light or dark background.
-- **Layout:** logo.png on the left at 120-140px. Extension name and tagline centered or right-aligned. Three feature highlights in a row at the bottom: "Image Editing", "PDF Tools", "Local Processing".
+- **Layout:** icon-128.png on the left at 120-140px. Extension name and tagline centered or right-aligned. Three feature highlights in a row at the bottom: "Image Editing", "PDF Tools", "Local Processing".
 - **Typography:** Title at 48-56px, tagline at 24-28px, feature labels at 18-20px. Sans-serif.
 - **Color:** If dark background, use white text with gold (#c8a951) accents. If light, use dark text (#2a2520) with gold accents.
 - **No stock photos.** No screenshots. Logo and text only.
@@ -167,13 +167,13 @@ All screenshots should be 1280x800 pixels.
 
 ## Store Icons
 
-Use logo.png resized to the following dimensions. Do not modify the logo design. Maintain transparency.
+Generated from the 512x512 source icon. Do not modify the logo design. Maintain transparency.
 
 | Size | Filename | Use |
 | --- | --- | --- |
-| 16x16 | icon16.png | Toolbar icon |
-| 32x32 | icon32.png | Toolbar icon (retina) |
-| 48x48 | icon48.png | Extensions page icon |
-| 128x128 | icon128.png | Web Store listing icon |
+| 16x16 | icon-16.png | Toolbar icon |
+| 32x32 | icon-32.png | Toolbar icon (retina) |
+| 48x48 | icon-48.png | Extensions page icon |
+| 128x128 | icon-128.png | Web Store listing icon |
 
-The manifest.json already references logo.png for all sizes. For the Web Store submission, provide separate resized copies if required.
+The manifest.json references icon-16.png, icon-32.png, icon-48.png, and icon-128.png for all required sizes.
