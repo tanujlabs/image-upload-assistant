@@ -1,0 +1,53 @@
+{
+  "name": "image-upload-assistant",
+  "version": "1.0.0",
+  "description": "A privacy-first Chrome extension for editing and optimizing images and PDFs locally before uploading.",
+  "type": "module",
+  "license": "MIT",
+  "author": "TanujLabs",
+  "homepage": "https://github.com/tanujlabs/image-upload-assistant",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tanujlabs/image-upload-assistant.git"
+  },
+  "bugs": {
+    "url": "https://github.com/tanujlabs/image-upload-assistant/issues"
+  },
+  "keywords": [
+    "chrome-extension",
+    "image-editor",
+    "pdf-tools",
+    "file-processing",
+    "browser-extension",
+    "productivity",
+    "image-processing",
+    "privacy",
+    "crop",
+    "resize"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "lint": "oxlint",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "browser-image-compression": "^2.0.2",
+    "cropperjs": "^2.1.1",
+    "jszip": "^3.10.1",
+    "pdf-lib": "^1.17.1",
+    "pdfjs-dist": "^3.11.174",
+    "pica": "^10.0.2",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7"
+  },
+  "devDependencies": {
+    "@types/node": "^24.13.2",
+    "@types/react": "^19.2.17",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^6.0.3",
+    "oxlint": "^1.71.0",
+    "typescript": "~6.0.2",
+    "vite": "^8.1.1"
+  }
+}

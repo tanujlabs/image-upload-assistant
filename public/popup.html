@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Image Upload Assistant</title>
+    <style>
+      :root { color: #2a2520; font-family: Inter, ui-sans-serif, system-ui, sans-serif; }
+      body { width: 270px; margin: 0; background: #f5f0e8; }
+      main { padding: 16px; border: 2px solid #c8a951; border-radius: 12px; background: linear-gradient(140deg, rgba(255,252,245,.94), rgba(245,240,232,.88)); }
+      header { display: flex; align-items: center; gap: 10px; }
+      img { width: 30px; height: 30px; border-radius: 8px; }
+      h1 { margin: 0; font-size: 14px; letter-spacing: -.01em; color: #2a2520; }
+      p { margin: 3px 0 0; color: #8a7a5a; font-size: 11px; }
+      .status { display: flex; align-items: center; justify-content: space-between; margin-top: 16px; padding: 12px; border: 1px solid rgba(200, 169, 81, .30); border-radius: 10px; background: rgba(255, 252, 245, .70); }
+      strong { display: block; font-size: 12px; color: #2a2520; } small { color: #8a7a5a; font-size: 10px; }
+      button { position: relative; width: 42px; height: 24px; border: 0; border-radius: 99px; background: #c8b890; cursor: pointer; transition: background .18s ease; }
+      button::after { position: absolute; top: 3px; left: 3px; width: 18px; height: 18px; border-radius: 50%; background: white; content: ''; box-shadow: 0 1px 3px rgba(42, 37, 32, .25); transition: transform .18s ease; }
+      button[aria-checked="true"] { background: #c8a951; } button[aria-checked="true"]::after { transform: translateX(18px); }
+      footer { margin-top: 12px; color: #8a7a5a; font-size: 10px; text-align: center; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header><img src="logo.png" alt="" /><div><h1>Image Upload Assistant</h1><p>Local upload editing</p></div></header>
+      <div class="status"><div><strong id="state">Enabled</strong><small>Show assistant beside uploads</small></div><button id="toggle" type="button" role="switch" aria-checked="true" aria-label="Enable Image Upload Assistant"></button></div>
+      <footer>Powered by <a href="https://tanujlabs.com" target="_blank" rel="noreferrer" style="color: #8a7a5a; text-decoration: none;">TanujLabs</a></footer>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>
