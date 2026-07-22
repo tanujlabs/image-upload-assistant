@@ -1,6 +1,6 @@
 {
   "name": "image-upload-assistant",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Edit, optimize, and upload images and PDFs without leaving the page. All processing is local.",
   "type": "module",
   "license": "MIT",

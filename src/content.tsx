@@ -7,7 +7,7 @@ import theme from './extension/theme.css?inline'
 const launcherStyle = document.createElement('style')
 launcherStyle.textContent = `
   .image-upload-assistant-launcher {
-    position: fixed !important; z-index: 2147483646 !important; display: grid !important; place-items: center !important;
+    position: absolute !important; z-index: 2147483646 !important; display: grid !important; place-items: center !important;
     width: 20px !important; height: 20px !important; margin: 0 !important; padding: 0 !important;
     border: 0 !important; border-radius: 5px !important;
     background: rgba(245, 240, 232, .82) !important; color: #8a6f1a !important; font: inherit !important; font-size: 16px !important;
