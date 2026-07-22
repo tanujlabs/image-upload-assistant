@@ -105,8 +105,13 @@ export function useInputLaunchers(onOpen: (input: HTMLInputElement) => void, ena
       else button.hidden = true
     }
 
+    const isOwnShadowRoot = (root: ShadowRoot): boolean => {
+      return root.host instanceof HTMLElement && root.host.id === 'image-upload-assistant-root'
+    }
+
     const observeRoot = (root: Document | ShadowRoot) => {
       if (observedRoots.has(root)) return
+      if (root instanceof ShadowRoot && isOwnShadowRoot(root)) return
       observedRoots.add(root)
       observer.observe(root, { childList: true, subtree: true })
       root.querySelectorAll<HTMLInputElement>('input[type="file"]').forEach(addLauncher)
@@ -117,8 +122,8 @@ export function useInputLaunchers(onOpen: (input: HTMLInputElement) => void, ena
       if (!(node instanceof Element)) return
       if (node instanceof HTMLInputElement && node.type === 'file') addLauncher(node)
       node.querySelectorAll<HTMLInputElement>('input[type="file"]').forEach(addLauncher)
-      if (node.shadowRoot) observeRoot(node.shadowRoot)
-      node.querySelectorAll<Element>('*').forEach((element) => { if (element.shadowRoot) observeRoot(element.shadowRoot) })
+      if (node.shadowRoot && !isOwnShadowRoot(node.shadowRoot)) observeRoot(node.shadowRoot)
+      node.querySelectorAll<Element>('*').forEach((element) => { if (element.shadowRoot && !isOwnShadowRoot(element.shadowRoot)) observeRoot(element.shadowRoot) })
     }
 
     observeRoot(document)
